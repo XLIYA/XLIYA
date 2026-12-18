@@ -10,6 +10,9 @@
   <a href="https://github.com/XLIYA">
     <img src="https://img.shields.io/badge/GitHub-XLIYA-181717?style=for-the-badge&logo=github&logoColor=white" alt="XLIYA on GitHub" />
   </a>
+  <a href="https://www.linkedin.com/in/ilya-ag">
+    <img src="https://img.shields.io/badge/LinkedIn-Ilya%20Aghaei-0A66C2?style=for-the-badge" alt="Ilya Aghaei on LinkedIn" />
+  </a>
   <a href="https://ilya-aghaei-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-View%20My%20Work-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Ilya Aghaei's portfolio" />
   </a>
@@ -37,13 +40,13 @@
       <p align="center"><code>Next.js</code> <code>TypeScript</code> <code>TanStack Query</code> <code>Tailwind CSS</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🎧 Wavify</h3>
+      <h3 align="center">🎧 RUDO Streaming</h3>
       <p align="center">
-        <a href="https://wavify.ir/">
-          <img src="https://img.shields.io/badge/Visit-wavify.ir-450a0a?style=for-the-badge&logo=applemusic&logoColor=white" alt="Visit Wavify" />
+        <a href="https://rudo.ir/">
+          <img src="https://img.shields.io/badge/Visit-rudo.ir-450a0a?style=for-the-badge&logo=applemusic&logoColor=white" alt="Visit RUDO Streaming" />
         </a>
       </p>
-      <p>An independent full-stack music streaming project covering the user interface, backend integration, and real product features.</p>
+      <p>I built the music player interface and the backend services that stream tracks to listeners.</p>
       <p align="center"><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Express</code> <code>PostgreSQL</code></p>
     </td>
   </tr>
@@ -53,18 +56,17 @@
 
 ## About me
 
-- Front-end developer with **1+ year of professional experience** building web applications with **React, Next.js, and TypeScript**.
-- Delivered features, UI improvements, and bug fixes for business software, including **Asman**, used by approximately **30 automotive dealerships**.
-- Experienced in reusable components, responsive interfaces, forms, data tables, search, interactive filters, and REST API integration with loading, error, and empty states.
-- Independently build full-stack side projects to strengthen product, UI, and integration skills.
-- **B.Sc. Computer Engineering** student at Islamic Azad University, Karaj; completed a **7-month React.js bootcamp** at Maktab Sharif.
-- Based in **Karaj, Alborz, Iran** · English: **Intermediate**.
+I'm a front-end developer based in **Karaj, Alborz, Iran** with over a year of professional experience building web applications with **React, Next.js and TypeScript**. I also design and build full-stack projects, from storefronts to music streaming and team task management.
+
+- **Education** · B.Sc. in Computer Engineering at Islamic Azad University, Karaj (Sep 2022 – present)
+- **Training** · [React.js Bootcamp at Maktab Sharif](https://maktabsharif.ir/143-Ilia-Aghaei) · 420+ hours (Apr – Sep 2026)
+- **English** · Upper-intermediate (B2) · Reading, writing and listening at B2, speaking at B1
 
 ### Experience
 
 **Front-End Developer · MRB Group** — May 2025 – September 2026
 
-Developed and maintained Asman frontend features across four business modules, independently handled assigned implementation and bug-fix tasks, and collaborated with teammates on integration and consistent application behavior.
+At MRB Group, I built reusable React components, responsive forms and data tables for **Asman**, a platform used by about **30 automotive dealerships**. I added search, status filters and order details to parts tracking and integrated REST APIs with loading, error and empty states. I also worked with the team to resolve UI issues across modules.
 
 ### Resume
 
@@ -86,40 +88,49 @@ Developed and maintained Asman frontend features across four business modules, i
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3>Wavify</h3>
-      <p>Independent full-stack music streaming platform with an Express and PostgreSQL backend.</p>
-      <a href="https://wavify.ir/">
-        <img src="https://img.shields.io/badge/Live%20Project-Open-dc2626?style=flat-square&logo=vercel&logoColor=white" alt="Open the live Wavify project" />
+      <h3>RUDO Streaming</h3>
+      <p>A full-stack music streaming platform built with Next.js, Express and PostgreSQL.</p>
+      <a href="https://rudo.ir/">
+        <img src="https://img.shields.io/badge/Live%20Project-Open-dc2626?style=flat-square&logo=vercel&logoColor=white" alt="Open the live RUDO Streaming project" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Rudo Quest</h3>
-      <p>Independent full-stack collaborative task-management app built with Next.js Route Handlers and Supabase.</p>
+      <p>A task manager for teams to organize work and track tasks together, built with Next.js Route Handlers and Supabase.</p>
       <a href="https://rudo-quest.vercel.app/">
         <img src="https://img.shields.io/badge/Live%20Project-Open-450a0a?style=flat-square&logo=vercel&logoColor=white" alt="Open the live Rudo Quest project" />
+      </a>
+      <a href="https://github.com/XLIYA/Rudo-Quest">
+        <img src="https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github&logoColor=white" alt="View Rudo Quest source code" />
       </a>
     </td>
     <td width="50%" valign="top">
       <h3>Indigo Accessories</h3>
-      <p>Independent full-stack e-commerce project built with Next.js Route Handlers and Supabase.</p>
+      <p>I built the storefront, APIs and database integration with Next.js Route Handlers and Supabase.</p>
       <a href="https://indigo-accessories.vercel.app/">
         <img src="https://img.shields.io/badge/Live%20Project-Open-450a0a?style=flat-square&logo=vercel&logoColor=white" alt="Open the live Indigo Accessories project" />
+      </a>
+      <a href="https://github.com/XLIYA/indigo-accessories">
+        <img src="https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github&logoColor=white" alt="View Indigo Accessories source code" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Watch Store</h3>
-      <p>A watch e-commerce storefront with a responsive shopping experience.</p>
+      <p>An RTL storefront with watch comparisons, wrist previews, a cart, simulated checkout and an admin dashboard. Built with Next.js, TypeScript and PostgreSQL.</p>
       <a href="https://watch-store-nu-ten.vercel.app/">
         <img src="https://img.shields.io/badge/Live%20Project-Open-dc2626?style=flat-square&logo=vercel&logoColor=white" alt="Open the live Watch Store project" />
+      </a>
+      <a href="https://github.com/XLIYA/watch-store">
+        <img src="https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github&logoColor=white" alt="View Watch Store source code" />
       </a>
     </td>
     <td width="50%" valign="top">
       <h3>Asia Khodro</h3>
-      <p>Implemented the complete frontend of a commercial vehicle deposit payment portal, including forms, validation, and a clear multi-step flow.</p>
+      <p>At MRB Group, I built the full front end for a vehicle deposit portal, including form validation and a multi-step payment flow.</p>
       <a href="https://asiakhodro9117.ir/">
         <img src="https://img.shields.io/badge/Live%20Project-Open-dc2626?style=flat-square&logo=vercel&logoColor=white" alt="Open the live Asia Khodro project" />
       </a>
